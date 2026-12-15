@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3Af8c8dc%2C100%3Ad86b9a&height=180&section=header&text=Maria%20Paes&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Maria Paes" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1100&color=D76191&center=true&vCenter=true&width=580&lines=Desenvolvimento+de+sistemas;Design+e+experi%C3%AAncias+digitais;Ideias+que+se+transformam+em+projetos" alt="Desenvolvimento, design e projetos digitais" />
+</div>
+
 # Maria Paes
 
 Desenvolvimento de sistemas, design e projetos digitais.
